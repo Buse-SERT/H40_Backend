@@ -34,3 +34,15 @@ C:\Users\safak\Desktop\modeladmin\backend\ModelAdmin.Domain\obj\Debug\net8.0\Mod
 C:\Users\safak\Desktop\modeladmin\backend\ModelAdmin.Domain\obj\Debug\net8.0\refint\ModelAdmin.Domain.dll
 C:\Users\safak\Desktop\modeladmin\backend\ModelAdmin.Domain\obj\Debug\net8.0\ModelAdmin.Domain.pdb
 C:\Users\safak\Desktop\modeladmin\backend\ModelAdmin.Domain\obj\Debug\net8.0\ref\ModelAdmin.Domain.dll
+C:\Users\buse\MA_Backend\backend\ModelAdmin.Domain\bin\Debug\net8.0\ModelAdmin.Domain.deps.json
+C:\Users\buse\MA_Backend\backend\ModelAdmin.Domain\bin\Debug\net8.0\ModelAdmin.Domain.dll
+C:\Users\buse\MA_Backend\backend\ModelAdmin.Domain\bin\Debug\net8.0\ModelAdmin.Domain.pdb
+C:\Users\buse\MA_Backend\backend\ModelAdmin.Domain\obj\Debug\net8.0\ModelAdmin.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\buse\MA_Backend\backend\ModelAdmin.Domain\obj\Debug\net8.0\ModelAdmin.Domain.AssemblyInfoInputs.cache
+C:\Users\buse\MA_Backend\backend\ModelAdmin.Domain\obj\Debug\net8.0\ModelAdmin.Domain.AssemblyInfo.cs
+C:\Users\buse\MA_Backend\backend\ModelAdmin.Domain\obj\Debug\net8.0\ModelAdmin.Domain.csproj.CoreCompileInputs.cache
+C:\Users\buse\MA_Backend\backend\ModelAdmin.Domain\obj\Debug\net8.0\ModelAdmin.Domain.sourcelink.json
+C:\Users\buse\MA_Backend\backend\ModelAdmin.Domain\obj\Debug\net8.0\ModelAdmin.Domain.dll
+C:\Users\buse\MA_Backend\backend\ModelAdmin.Domain\obj\Debug\net8.0\refint\ModelAdmin.Domain.dll
+C:\Users\buse\MA_Backend\backend\ModelAdmin.Domain\obj\Debug\net8.0\ModelAdmin.Domain.pdb
+C:\Users\buse\MA_Backend\backend\ModelAdmin.Domain\obj\Debug\net8.0\ref\ModelAdmin.Domain.dll

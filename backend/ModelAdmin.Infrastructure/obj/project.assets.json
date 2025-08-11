@@ -4856,19 +4856,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\safak\\.nuget\\packages\\": {}
+    "C:\\Users\\buse\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\safak\\Desktop\\modeladmin\\backend\\ModelAdmin.Infrastructure\\ModelAdmin.Infrastructure.csproj",
+      "projectUniqueName": "C:\\Users\\buse\\MA_Backend\\backend\\ModelAdmin.Infrastructure\\ModelAdmin.Infrastructure.csproj",
       "projectName": "ModelAdmin.Infrastructure",
-      "projectPath": "C:\\Users\\safak\\Desktop\\modeladmin\\backend\\ModelAdmin.Infrastructure\\ModelAdmin.Infrastructure.csproj",
-      "packagesPath": "C:\\Users\\safak\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\safak\\Desktop\\modeladmin\\backend\\ModelAdmin.Infrastructure\\obj\\",
+      "projectPath": "C:\\Users\\buse\\MA_Backend\\backend\\ModelAdmin.Infrastructure\\ModelAdmin.Infrastructure.csproj",
+      "packagesPath": "C:\\Users\\buse\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\buse\\MA_Backend\\backend\\ModelAdmin.Infrastructure\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\safak\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\buse\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
@@ -4880,11 +4880,11 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\safak\\Desktop\\modeladmin\\backend\\ModelAdmin.Application\\ModelAdmin.Application.csproj": {
-              "projectPath": "C:\\Users\\safak\\Desktop\\modeladmin\\backend\\ModelAdmin.Application\\ModelAdmin.Application.csproj"
+            "C:\\Users\\buse\\MA_Backend\\backend\\ModelAdmin.Application\\ModelAdmin.Application.csproj": {
+              "projectPath": "C:\\Users\\buse\\MA_Backend\\backend\\ModelAdmin.Application\\ModelAdmin.Application.csproj"
             },
-            "C:\\Users\\safak\\Desktop\\modeladmin\\backend\\ModelAdmin.Domain\\ModelAdmin.Domain.csproj": {
-              "projectPath": "C:\\Users\\safak\\Desktop\\modeladmin\\backend\\ModelAdmin.Domain\\ModelAdmin.Domain.csproj"
+            "C:\\Users\\buse\\MA_Backend\\backend\\ModelAdmin.Domain\\ModelAdmin.Domain.csproj": {
+              "projectPath": "C:\\Users\\buse\\MA_Backend\\backend\\ModelAdmin.Domain\\ModelAdmin.Domain.csproj"
             }
           }
         }
@@ -4929,7 +4929,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.410/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.412/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

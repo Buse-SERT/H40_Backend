@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ModelAdmin.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+084dd1d94a0339a3d30da0e0ddb8654564084723")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a7394299570b04b3e5e86fb92b2f5f05a4dbd5cb")]
 [assembly: System.Reflection.AssemblyProductAttribute("ModelAdmin.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ModelAdmin.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

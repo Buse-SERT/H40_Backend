@@ -8,6 +8,6 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = ModelAdmin.Domain
-build_property.ProjectDir = C:\Users\safak\Desktop\modeladmin\backend\ModelAdmin.Domain\
+build_property.ProjectDir = C:\Users\buse\MA_Backend\backend\ModelAdmin.Domain\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
